@@ -1,0 +1,28 @@
+# =========================
+# Dados e Modelos do SynthPlate-LPR
+# =========================
+# Ignora todas as imagens sintéticas e anotações pesadas
+data/
+!data/.keep 
+
+# Ignora os pesos do modelo treinado (arquivos pesados de IA)
+models/
+!models/.keep
+
+# =========================
+# Python e Ambientes Virtuais
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais
+venv/
+.venv/
+
+# =========================
+# Jupyter Notebooks e IDEs
+# =========================
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
